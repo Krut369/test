@@ -1,0 +1,811 @@
+[
+    {
+        "typeOfProcess": "Amine Treating Unit",
+        "corrosionLoopData": [
+            {
+                "corrosionLoop": "Amine Regenerator - OverHead Condenser"
+            },
+            {
+                "corrosionLoop": "Amine Regenerator - OverHead Piping"
+            },
+            {
+                "corrosionLoop": "Knock Out Drum "
+            },
+            {
+                "corrosionLoop": "Lean Amine - Amine Regenerator Outlet to Rich/Lean Exchangers"
+            },
+            {
+                "corrosionLoop": "Lean Amine - Rich/Lean Exchangers to Gas and Liquid Contactor"
+            },
+            {
+                "corrosionLoop": "Liquid Feed - Liquid and Gas Contactor"
+            },
+            {
+                "corrosionLoop": "MEA -  Reclaimer  to  Bottom Inlet Of Amine Regenerator"
+            },
+            {
+                "corrosionLoop": "MEA - Reboiler to Bottom Inlet Of Amine Regenerator"
+            },
+            {
+                "corrosionLoop": "MEA - Reclaimer"
+            },
+            {
+                "corrosionLoop": "OverHead Accumulator"
+            },
+            {
+                "corrosionLoop": "OverHead Accumulator Outlet to Top Inlet of Amine Regenerator"
+            },
+            {
+                "corrosionLoop": "Regenerator - Reboiler"
+            },
+            {
+                "corrosionLoop": "Regenerator - Reboiler Outlet to Reclaimer"
+            },
+            {
+                "corrosionLoop": "Regnerator - Amine Regenerator"
+            },
+            {
+                "corrosionLoop": "Rich Amine -  Flash Drum"
+            },
+            {
+                "corrosionLoop": "Rich Amine -  Rich/Lean Exchangers to Amine Regenerator"
+            },
+            {
+                "corrosionLoop": "Rich Amine - Flash Drum to Rich/Lean Exchangers"
+            },
+            {
+                "corrosionLoop": "Rich Amine - Liquid and Gas Contactor outlet to Rich Amine Flash Drum"
+            },
+            {
+                "corrosionLoop": "Rich/Lean Exchangers"
+            }
+        ]
+    },
+    {
+        "typeOfProcess": "Catalytic Reforming - Fixed Bed Unit",
+        "corrosionLoopData": [
+            {
+                "corrosionLoop": "Compressor"
+            },
+            {
+                "corrosionLoop": "Feed/Effluent Heat Exchanger to Product Separator Line"
+            },
+            {
+                "corrosionLoop": "Furnace"
+            },
+            {
+                "corrosionLoop": "Furnace Outlet"
+            },
+            {
+                "corrosionLoop": "Reactor"
+            },
+            {
+                "corrosionLoop": "Stabiliser"
+            },
+            {
+                "corrosionLoop": "Stabilizer Overhead Accumulator"
+            },
+            {
+                "corrosionLoop": "Stabilizer Overhead Condensor"
+            }
+        ]
+    },
+    {
+        "typeOfProcess": "Catalytic Reforming—Continuous Catalytic Reforming (CCR) Unit",
+        "corrosionLoopData": [
+            {
+                "corrosionLoop": "Combined Feed Exchanger Bottom"
+            },
+            {
+                "corrosionLoop": "Combined Feed Exchanger OH"
+            },
+            {
+                "corrosionLoop": "Debutanizer OH"
+            },
+            {
+                "corrosionLoop": "Debutanizer OH Condenser"
+            },
+            {
+                "corrosionLoop": "Debutanizer OH Drum"
+            },
+            {
+                "corrosionLoop": "H2 Recycle Compressor"
+            },
+            {
+                "corrosionLoop": "HCl Treater"
+            },
+            {
+                "corrosionLoop": "Heater( H1,H2,H3,H4)"
+            },
+            {
+                "corrosionLoop": "Products Separator Inlet : Exchanger"
+            },
+            {
+                "corrosionLoop": "Reactor (R1,R2,R3,R4)"
+            },
+            {
+                "corrosionLoop": "Reactor Feed"
+            },
+            {
+                "corrosionLoop": "Recontactor Bottom Exchanger"
+            },
+            {
+                "corrosionLoop": "Recontactor Inlet: Exchanger"
+            },
+            {
+                "corrosionLoop": "Spent Catalyst Collector "
+            }
+        ]
+    },
+    {
+        "typeOfProcess": "Caustic Treating Unit",
+        "corrosionLoopData": [
+            {
+                "corrosionLoop": "Caustic Prewash Line"
+            },
+            {
+                "corrosionLoop": "Caustic Settler"
+            },
+            {
+                "corrosionLoop": "Desulfide Separator"
+            },
+            {
+                "corrosionLoop": "Extractor Column Bottom"
+            },
+            {
+                "corrosionLoop": "Extractor Column OH"
+            },
+            {
+                "corrosionLoop": "Feed Column"
+            },
+            {
+                "corrosionLoop": "Fresh Caustic Line"
+            },
+            {
+                "corrosionLoop": "Oxidizer Column"
+            },
+            {
+                "corrosionLoop": "Regenerated Caustic Outlet Line"
+            },
+            {
+                "corrosionLoop": "Rich Caustic to Oxidizer Column"
+            },
+            {
+                "corrosionLoop": "Sand Filter Column"
+            },
+            {
+                "corrosionLoop": "Sand Filter: Feed Line"
+            },
+            {
+                "corrosionLoop": "Sand Filter: Treated Product Discharge Line"
+            }
+        ]
+    },
+    {
+        "typeOfProcess": "Crude and Vacuum Unit",
+        "corrosionLoopData": [
+            {
+                "corrosionLoop": "Atmospheric Tower Bottoms"
+            },
+            {
+                "corrosionLoop": "Atmospheric Tower Feed: Desalter Feed Line "
+            },
+            {
+                "corrosionLoop": "Atmospheric Tower Feed: Desalter Outlet"
+            },
+            {
+                "corrosionLoop": "Atmospheric Tower Feed:Atmospheric Furnace inlet "
+            },
+            {
+                "corrosionLoop": "Atmospheric Tower Feed:Atmospheric Furnace Outlet line"
+            },
+            {
+                "corrosionLoop": "Atmospheric Tower Feed:Hot Crude Preheat"
+            },
+            {
+                "corrosionLoop": "Atmospheric Tower Overhead Condenser"
+            },
+            {
+                "corrosionLoop": "Atmospheric Tower Overhead Drum"
+            },
+            {
+                "corrosionLoop": "Atmospheric Tower Overhead:K.O Pot"
+            },
+            {
+                "corrosionLoop": "Atmospheric Tower Top Head"
+            },
+            {
+                "corrosionLoop": "Stripper Tower Connected to Atmospheric Tower"
+            },
+            {
+                "corrosionLoop": "Stripper Tower Connected to Vacuum Tower"
+            },
+            {
+                "corrosionLoop": "Vacuum Tower Bottoms"
+            },
+            {
+                "corrosionLoop": "Vacuum Tower Feed: Vacuum Heater"
+            },
+            {
+                "corrosionLoop": "Vacuum Tower Feed:Vacuum Heater Outlet"
+            },
+            {
+                "corrosionLoop": "Vacuum Tower Head"
+            },
+            {
+                "corrosionLoop": "Vacuum Tower Overhead: Vacuum Eductor System"
+            }
+        ]
+    },
+    {
+        "typeOfProcess": "Delayed Coker Unit",
+        "corrosionLoopData": [
+            {
+                "corrosionLoop": "Coke Drum Bottom"
+            },
+            {
+                "corrosionLoop": "Coke Drum Feed Line"
+            },
+            {
+                "corrosionLoop": "Coke Drum Top Head"
+            },
+            {
+                "corrosionLoop": "Coke Heater"
+            },
+            {
+                "corrosionLoop": "Feed Line"
+            },
+            {
+                "corrosionLoop": "Fractionator Bottom"
+            },
+            {
+                "corrosionLoop": "Fractionator OH and Reflux"
+            },
+            {
+                "corrosionLoop": "HCGO Stripper Unit"
+            },
+            {
+                "corrosionLoop": "LCGO Stripper Unit"
+            },
+            {
+                "corrosionLoop": "Reflux Drum Gas and compressor unit"
+            },
+            {
+                "corrosionLoop": "Wet Coke Outlet Line"
+            }
+        ]
+    },
+    {
+        "typeOfProcess": "FCC Light Ends Recovery Unit",
+        "corrosionLoopData": [
+            {
+                "corrosionLoop": "Debutanizer Column Bottom"
+            },
+            {
+                "corrosionLoop": "Debutanizer OH"
+            },
+            {
+                "corrosionLoop": "Deethanizer Column Bottom"
+            },
+            {
+                "corrosionLoop": "Deethanizer Column Bottom Tank"
+            },
+            {
+                "corrosionLoop": "Deethanizer Column OH"
+            },
+            {
+                "corrosionLoop": "Feed from FCC Main Fractionator"
+            },
+            {
+                "corrosionLoop": "Feed to Deethanizer"
+            },
+            {
+                "corrosionLoop": "FeedLine to Debutanizer"
+            },
+            {
+                "corrosionLoop": "Gaseous Feed to 1st Stage Compression"
+            },
+            {
+                "corrosionLoop": "Gaseous Feed to 2nd Stage Compression"
+            },
+            {
+                "corrosionLoop": "Liquid Feed to 2nd Stage Compression"
+            },
+            {
+                "corrosionLoop": "Main Fractionator Overhead Accumulator"
+            },
+            {
+                "corrosionLoop": "Sour Water Line"
+            },
+            {
+                "corrosionLoop": "Wet Gas Compression : Compressor Feed Inlet"
+            },
+            {
+                "corrosionLoop": "Wet Gas Compression : Compressor Feed Outlet"
+            },
+            {
+                "corrosionLoop": "Wet Gas Compression : Heat Exchanger"
+            },
+            {
+                "corrosionLoop": "Wet Gas Compression : Heat Exchanger Outlet"
+            },
+            {
+                "corrosionLoop": "Wet Gas Compression: 1st Stage Accumulator"
+            },
+            {
+                "corrosionLoop": "Wet Gas Compression: 2nd Stage Accumulator"
+            }
+        ]
+    },
+    {
+        "typeOfProcess": "Fluid Catalytic Cracking Unit",
+        "corrosionLoopData": [
+            {
+                "corrosionLoop": "FCC Feed line - Pre Heater"
+            },
+            {
+                "corrosionLoop": "FCC Feed line to Reactor"
+            },
+            {
+                "corrosionLoop": "FCC Feed line to Reactor - Feed Nozzle"
+            },
+            {
+                "corrosionLoop": "Reactor - Riser"
+            },
+            {
+                "corrosionLoop": "Reactor - Stripper"
+            },
+            {
+                "corrosionLoop": "Reactor - Cyclones Stages connector"
+            },
+            {
+                "corrosionLoop": "Reactor - Top Section (Shell Portion)"
+            },
+            {
+                "corrosionLoop": "Reactor - Cyclones"
+            },
+            {
+                "corrosionLoop": "Reactor - Overhead Line"
+            },
+            {
+                "corrosionLoop": "Main Fractionator - Bottom Inlet from Reactor Overhead line"
+            },
+            {
+                "corrosionLoop": "Main Fractionator - Bottom Section / Dome"
+            },
+            {
+                "corrosionLoop": "Main Fractionator - Bottom Outlet line"
+            },
+            {
+                "corrosionLoop": "Main Fractionator - Interconnected Heat exchanger"
+            },
+            {
+                "corrosionLoop": "Main Fractionator - Top Section / Dome"
+            },
+            {
+                "corrosionLoop": "Main Fractionator - From Packing to Heavy cracked Gasoline line"
+            },
+            {
+                "corrosionLoop": "Main Fractionator - LCO (Light Cycle Oil) line & HCO (Heavy Cycle Oil) line to stripper Tower"
+            },
+            {
+                "corrosionLoop": "Main Fractionator with Stripper Tower - Middle, Bottom shell portion and its outlet"
+            },
+            {
+                "corrosionLoop": "Regenerated & Spent Catalyst Transfer line - Slide valve"
+            },
+            {
+                "corrosionLoop": "Regenerated & Spent Catalyst Transfer line (After Slide valve)"
+            },
+            {
+                "corrosionLoop": "Spent Catalyst Transfer line (Before slide valve)"
+            },
+            {
+                "corrosionLoop": "Regenerator - Expansion Bellows"
+            },
+            {
+                "corrosionLoop": "Regenerator - Top Section / Dome (Shell Portion)"
+            },
+            {
+                "corrosionLoop": "Regenerator - Middle Section (Shell Portion)"
+            },
+            {
+                "corrosionLoop": "Regenerator - Cyclones Stages connector"
+            },
+            {
+                "corrosionLoop": "Regenerator - Cyclones"
+            },
+            {
+                "corrosionLoop": "Flue Gas Transfer Line"
+            },
+            {
+                "corrosionLoop": "Flue Gas Transfer Line - Slide Valve"
+            },
+            {
+                "corrosionLoop": "Flue Gas Transfer Line - Steam Generator (HE)"
+            }
+        ]
+    },
+    {
+        "typeOfProcess": "HF Alkylation Unit",
+        "corrosionLoopData": [
+            {
+                "corrosionLoop": "Feed Line - Fresh acid, Recycle acid, Dry propylene Butylene"
+            },
+            {
+                "corrosionLoop": "Feed Line - Combined Reactor Settler"
+            },
+            {
+                "corrosionLoop": "Acid Line - Combine Reactor Settler to Acid Vaporizer"
+            },
+            {
+                "corrosionLoop": "Acid Line - Acid Vaporizer"
+            },
+            {
+                "corrosionLoop": "Acid Line - Acid Vaporizer to Acid Regenerator"
+            },
+            {
+                "corrosionLoop": "Acid Line - Acid Regenerator"
+            },
+            {
+                "corrosionLoop": "Acid Line - Acid Regenerator to ASO"
+            },
+            {
+                "corrosionLoop": "Main Fractionator - Expansion Bellows"
+            },
+            {
+                "corrosionLoop": "Main Fractionator - Reboiler"
+            },
+            {
+                "corrosionLoop": "Main Fractionator Overhead - Line"
+            },
+            {
+                "corrosionLoop": "Main Fractionator Overhead - Condensers"
+            },
+            {
+                "corrosionLoop": "Reciever"
+            },
+            {
+                "corrosionLoop": "Recycle Acid - Reciever Line to Feed Line"
+            },
+            {
+                "corrosionLoop": "Propane Stripper - Top Head"
+            },
+            {
+                "corrosionLoop": "Propane Stripper Overhead - line connected to Main Fractionator overhead line"
+            },
+            {
+                "corrosionLoop": "Propane Deflourinators"
+            },
+            {
+                "corrosionLoop": "Propane Deflourinators - Bottom Outlet to Bottom inlet of KOH Treaters"
+            },
+            {
+                "corrosionLoop": "Propane Deflourinators line - Product Condensers"
+            },
+            {
+                "corrosionLoop": "KOH Treaters"
+            },
+            {
+                "corrosionLoop": "Iso Butane Recycle Coolers"
+            }
+        ]
+    },
+    {
+        "typeOfProcess": "Hydrogen Reforming Unit",
+        "corrosionLoopData": [
+            {
+                "corrosionLoop": "Sulfur Absorber"
+            },
+            {
+                "corrosionLoop": "Methanator"
+            },
+            {
+                "corrosionLoop": "Steam Line to Steam Reformer"
+            },
+            {
+                "corrosionLoop": "Methane Feed Line to Steam Reformer"
+            },
+            {
+                "corrosionLoop": "Steam Reformer"
+            },
+            {
+                "corrosionLoop": "Steam Reformer Outlet"
+            },
+            {
+                "corrosionLoop": "Bypass Line over Waste Heat Exchanger"
+            },
+            {
+                "corrosionLoop": "Waste Heat Exchanger"
+            },
+            {
+                "corrosionLoop": "High Temperature Shift Converter"
+            },
+            {
+                "corrosionLoop": "High Temperature Shift Converter or Low Temperature Shift Converter Inlet"
+            },
+            {
+                "corrosionLoop": "Low Temperature Shift Converter"
+            },
+            {
+                "corrosionLoop": "CO2 K.O Pot Inlet"
+            },
+            {
+                "corrosionLoop": "CO2 Absorber"
+            },
+            {
+                "corrosionLoop": "CO2 Stripper Inlet"
+            },
+            {
+                "corrosionLoop": "CO2 Stripper"
+            },
+            {
+                "corrosionLoop": "Heater beside the CO2 Stripper"
+            },
+            {
+                "corrosionLoop": "HT Shift Effluent over methanator"
+            }
+        ]
+    },
+    {
+        "typeOfProcess": "Hydroprocessing Unit",
+        "corrosionLoopData": [
+            {
+                "corrosionLoop": "Feed to reactor"
+            },
+            {
+                "corrosionLoop": "Charge heater"
+            },
+            {
+                "corrosionLoop": "Reactor Overhead"
+            },
+            {
+                "corrosionLoop": "Reactor Bottom"
+            },
+            {
+                "corrosionLoop": "High Pressure Separator(HPS)-Inlet"
+            },
+            {
+                "corrosionLoop": "High Pressure Separator(HPS)"
+            },
+            {
+                "corrosionLoop": "High Pressure Separator(HPS)-Bottom"
+            },
+            {
+                "corrosionLoop": "Amine unit"
+            },
+            {
+                "corrosionLoop": "Low Pressure Separator(LPS)"
+            },
+            {
+                "corrosionLoop": "Stabilizer inlet"
+            },
+            {
+                "corrosionLoop": "Stabilizer Overhead"
+            },
+            {
+                "corrosionLoop": "Stabilizer bottom and reboiler"
+            }
+        ]
+    },
+    {
+        "typeOfProcess": "Isomerization Unit",
+        "corrosionLoopData": [
+            {
+                "corrosionLoop": "Desulfurized Butane Feed Driers"
+            },
+            {
+                "corrosionLoop": "Hydrogen Driers"
+            },
+            {
+                "corrosionLoop": "1st Stage Reactor Unit"
+            },
+            {
+                "corrosionLoop": "2nd Stage Reactor Unit"
+            },
+            {
+                "corrosionLoop": "Stabilizer FeedLine"
+            },
+            {
+                "corrosionLoop": "Stabilizer OH Drum"
+            },
+            {
+                "corrosionLoop": "Caustic Scrubber OH / Fuel Gas Line"
+            },
+            {
+                "corrosionLoop": "Caustic Heater Outlet"
+            },
+            {
+                "corrosionLoop": "Caustic Heater Inlet"
+            },
+            {
+                "corrosionLoop": "Fresh Caustic Line"
+            }
+        ]
+    },
+    {
+        "typeOfProcess": "Sour Water Stripper Unit",
+        "corrosionLoopData": [
+            {
+                "corrosionLoop": "Stripping Tower Feed line - Sour Water Feed drum"
+            },
+            {
+                "corrosionLoop": "Stripping Tower Feed line - Feed/Bottom Exchangers Inlet"
+            },
+            {
+                "corrosionLoop": "Stripping Tower Feed line - Feed/Bottom Exchangers"
+            },
+            {
+                "corrosionLoop": "Stripping Tower Feed line - Feed/Bottom Exchangers Outlet"
+            },
+            {
+                "corrosionLoop": "Stripping Tower OverHead Condenser"
+            },
+            {
+                "corrosionLoop": "Stripping Tower OverHead - Reflux Drum Inlet"
+            },
+            {
+                "corrosionLoop": "Stripping Tower OverHead - Reflux Drum"
+            },
+            {
+                "corrosionLoop": "Acid Gas to Sulfur plant line"
+            },
+            {
+                "corrosionLoop": "Stripping Tower - Top Head Inlet"
+            },
+            {
+                "corrosionLoop": "Stripping Tower - Middle Section, Bottoms. Reboiler, stripped sour water line"
+            }
+        ]
+    },
+    {
+        "typeOfProcess": "Sulfur Recovery Unit",
+        "corrosionLoopData": [
+            {
+                "corrosionLoop": "K.O.Pot"
+            },
+            {
+                "corrosionLoop": "Waste Heat Boiler: Combustion Zone"
+            },
+            {
+                "corrosionLoop": "Steam Drum"
+            },
+            {
+                "corrosionLoop": "Sulfur Condenser"
+            },
+            {
+                "corrosionLoop": "In-Line Burner"
+            },
+            {
+                "corrosionLoop": "Sulfur Converters:Stage 1"
+            },
+            {
+                "corrosionLoop": "Sulfur Converters:Stage 2"
+            },
+            {
+                "corrosionLoop": "Sulfur Feed to Sulfur Pit"
+            },
+            {
+                "corrosionLoop": "Steam Line in Sulfur Pit"
+            },
+            {
+                "corrosionLoop": "Waste Heat Boiler Tubes"
+            }
+        ]
+    },
+    {
+        "typeOfProcess": "Sulfuric Acid Alkylation Unit",
+        "corrosionLoopData": [
+            {
+                "corrosionLoop": "Feed Line - Olefin and Recycle Isobutane"
+            },
+            {
+                "corrosionLoop": "Feed Line - Feed Effluent Exchanger"
+            },
+            {
+                "corrosionLoop": "Contactor/reactor"
+            },
+            {
+                "corrosionLoop": "Contactor Outlet Line to Compressor, Condenser, Accumulator"
+            },
+            {
+                "corrosionLoop": "Contactor OverHead - Accumulator"
+            },
+            {
+                "corrosionLoop": "Reactor Product - Contactor/reactor to Settler"
+            },
+            {
+                "corrosionLoop": "Reactor product -Settler"
+            },
+            {
+                "corrosionLoop": "Reactor product- Settler Outlet Line to Feed Effluent Exchanger"
+            },
+            {
+                "corrosionLoop": "Reactor product - Feed Effluent Exchanger"
+            },
+            {
+                "corrosionLoop": "Reactor product - Feed Effluent Exchanger Outlet line to Caustic Treating"
+            },
+            {
+                "corrosionLoop": "Treatment - Caustic Treating"
+            },
+            {
+                "corrosionLoop": "Recycled NaOH line to Reactor Product line"
+            },
+            {
+                "corrosionLoop": "Treatment - Caustic Treating outlet to H20 Wash"
+            },
+            {
+                "corrosionLoop": "Treatment - H20 Wash"
+            },
+            {
+                "corrosionLoop": "Treated Fluid - H20 Wash Outlet to Deisobutanizer"
+            },
+            {
+                "corrosionLoop": "Treated Fluid - Heat Exchanger"
+            },
+            {
+                "corrosionLoop": "Deisobutanizer & Debutanizer over Head Line - Condenser"
+            },
+            {
+                "corrosionLoop": "Deisobutanizer & Debutanizer over Head - Accumulator"
+            },
+            {
+                "corrosionLoop": "Depropanizer over Head Line - Condenser"
+            },
+            {
+                "corrosionLoop": "Depropanizer over Head - Accumulator"
+            }
+        ]
+    },
+    {
+        "typeOfProcess": "Visc Breaker Unit",
+        "corrosionLoopData": [
+            {
+                "corrosionLoop": "Feed line "
+            },
+            {
+                "corrosionLoop": "Feed line - Visbreaker Heater Tubes"
+            },
+            {
+                "corrosionLoop": "Feed Line - Visbreaker Heater to Soaker Drum"
+            },
+            {
+                "corrosionLoop": "Feed Line - Soaker Drum"
+            },
+            {
+                "corrosionLoop": "Feed Line - Soaker Drum to Main Fractionator"
+            },
+            {
+                "corrosionLoop": "Main Fractionator - Top Head"
+            },
+            {
+                "corrosionLoop": "Main Fractionator - Internals"
+            },
+            {
+                "corrosionLoop": "Main Fractionator Overhead line"
+            },
+            {
+                "corrosionLoop": "Main Fractionator Overhead - Heat exchangers"
+            },
+            {
+                "corrosionLoop": "Main Fractionator Overhead - Reflux Drum"
+            },
+            {
+                "corrosionLoop": "Main Fractionator Overhead - Reflux Drum to pump"
+            },
+            {
+                "corrosionLoop": "Main Fractionator to Gas Oil Stripper"
+            },
+            {
+                "corrosionLoop": "Gas Oil Stripper"
+            },
+            {
+                "corrosionLoop": "Main Fractionator to Heavy Gas Oil"
+            },
+            {
+                "corrosionLoop": "Bottom of Main Fractionator to Fuel Oil or Vacuum flasher"
+            }
+        ]
+    }
+]
